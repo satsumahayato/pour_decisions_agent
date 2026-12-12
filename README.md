@@ -63,15 +63,7 @@ Screenshots from the web page on December 12, 2026.
 
 ![Building your plan](docs/screenshots/08-building-plan.png)
 
-### 9. Sample plan (offline)
-
-When no agent is connected, the page shows a saved sample plan for a Park Slope, Brooklyn restaurant and labels it "Sample plan · offline". It is not research for the answers entered.
-
-![Sample plan: summary cards, timeline and warnings](docs/screenshots/09a-sample-plan-top.png)
-
-![Sample plan: first step and roadmap](docs/screenshots/09b-sample-plan-roadmap.png)
-
-### 10. Live plan
+### 9. Your plan, researched live
 
 With the agent connected, the plan is researched live on official sites for the answers entered, here a new full-bar restaurant at 25 Broadway in Manhattan.
 
