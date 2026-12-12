@@ -1,0 +1,117 @@
+{
+  "type": "plan",
+  "summary": "For a new full-bar restaurant license (On Premises, OP 252) in Park Slope, you notify your community board (Brooklyn CB6 per the Borough President's directory), then file the application with the State Liquor Authority (SLA). The SLA says review takes about 22-26 weeks, but today (12/12/2026) is only about 16 weeks before your 4/1/2027 target. Plan to file a Temporary Retail Permit with the application, which the SLA says typically lets you open in under 30 days, though it is not guaranteed and has extra limits if the 500 Foot Law applies. Sources differ on timing: older community board and SLA pages say give notice at least 30 days BEFORE filing, but the SLA's Local Governments page says a FY2025 budget change lets you notify at the same time as filing, as long as the SLA can't act for 30 days. The notice also can't be sent more than 270 days before filing. Confirm your community board and which timing it expects.",
+  "steps": [
+    {
+      "order": 1,
+      "title": "Check 200/500 Foot Law at your address",
+      "agency": "NYS Liquor Authority (SLA)",
+      "form_name": "No form (use SLA LAMP mapping system)",
+      "form_url": "",
+      "submit_to": "Self-check; list schools/worship within 300 ft and on-premises licensees within 500 ft in your application",
+      "turnaround": "not stated",
+      "source_url": "https://sla.ny.gov/what-you-need-know-become-licensed-retailer"
+    },
+    {
+      "order": 2,
+      "title": "Form your business entity and get filing receipt",
+      "agency": "NYS Department of State / SLA prerequisite",
+      "form_name": "Secretary of State filing receipt (LLC/corp) or county clerk business certificate (sole proprietor/partnership)",
+      "form_url": "",
+      "submit_to": "Keep to include with SLA application",
+      "turnaround": "not stated",
+      "source_url": "https://sla.ny.gov/restaurant-license-quick-reference-0"
+    },
+    {
+      "order": 3,
+      "title": "Confirm Certificate of Occupancy (or Letter of No Objection)",
+      "agency": "NYC Department of Buildings",
+      "form_name": "Certificate of Occupancy (look up in DOB NOW/BIS; Letter of No Objection if built before 1938)",
+      "form_url": "https://www.nyc.gov/site/buildings/industry/obtain-a-co.page",
+      "submit_to": "NYC DOB (request through DOB NOW); copy goes to the community board and SLA files as required",
+      "turnaround": "not stated",
+      "source_url": "https://www.nyc.gov/site/buildings/industry/obtain-a-co.page"
+    },
+    {
+      "order": 4,
+      "title": "Send 30-day notice to Community Board 6",
+      "agency": "Brooklyn Community Board 6 (per SLA rules)",
+      "form_name": "Standardized Notice Form (check 'New Application and Temporary Retail Permit')",
+      "form_url": "https://sla.ny.gov/standardized-notice-form",
+      "submit_to": "Brooklyn Community Board 6, 250 Baltic Street, Brooklyn, NY 11201 (certified mail, overnight with tracking, personal delivery, or email only if the board accepts it). Confirm CB6 is your board.",
+      "turnaround": "SLA may not act on the application until 30 days after notice is given; notice must be no more than 270 days before filing",
+      "source_url": "https://sla.ny.gov/local-governments"
+    },
+    {
+      "order": 5,
+      "title": "Complete CB6 questionnaire and attend committee",
+      "agency": "Brooklyn Community Board 6",
+      "form_name": "CB6 Liquor License Application Questionnaire",
+      "form_url": "https://www.nyc.gov/assets/brooklyncb6/downloads/pdf/Forms/Liquor_License_Applicant_Package.pdf",
+      "submit_to": "Brooklyn CB6 district office (phone 718-643-3027). Bring menu, floor plan, CO and notice form as boards typically require.",
+      "turnaround": "not stated (board meets second Wednesday monthly per Borough President directory)",
+      "source_url": "https://www.brooklynbp.nyc.gov/community-boards"
+    },
+    {
+      "order": 6,
+      "title": "File SLA On-Premises (OP 252) application",
+      "agency": "NYS Liquor Authority (SLA)",
+      "form_name": "On Premises license application (Application Wizard, New York Business Express)",
+      "form_url": "https://www.businessexpress.ny.gov/app/answers/cms/a_id/3737/kw/alcoholic%20beverage%20on%20premise%20Permit",
+      "submit_to": "Follow the SLA cover sheet/checklist the wizard generates. Include fees (On-Premises Liquor, Kings County $4,352 for 2 years, plus filing fee per fee chart), $1,000 penal bond, lease, diagrams, photos, menu, proof of community board notice. Principals get fingerprinting instructions on the filing receipt.",
+      "turnaround": "Approximately 22-26 weeks for most applications; receipt can take up to 15 days after check is cashed",
+      "source_url": "https://sla.ny.gov/get-license"
+    },
+    {
+      "order": 7,
+      "title": "File Temporary Retail Permit with application",
+      "agency": "NYS Liquor Authority (SLA)",
+      "form_name": "Application for Temporary Retail (ST) Permit",
+      "form_url": "https://sla.ny.gov/temporary-operating-permit-application-retailers",
+      "submit_to": "NYS Liquor Authority Licensing, PO Box 782772, Philadelphia, PA 19178-2772 (initial permit, $640 for 180 days for non-beer-only on-premises)",
+      "turnaround": "Typically open in less than 30 days (not guaranteed; if the 500 Foot Law applies, no permit until the hearing finds public interest)",
+      "source_url": "https://www.businessexpress.ny.gov/app/answers/cms/a_id/3737/kw/alcoholic%20beverage%20on%20premise%20Permit"
+    },
+    {
+      "order": 8,
+      "title": "Publish notice and post notice at premises",
+      "agency": "NYS Liquor Authority (SLA)",
+      "form_name": "Notice of Publication and SLA notice to be posted at proposed premises (in application packet)",
+      "form_url": "https://sla.ny.gov/what-you-need-know-become-licensed-retailer",
+      "submit_to": "Newspaper (once a week for two weeks); post the SLA notice at the entrance within 10 days of filing",
+      "turnaround": "Publish weekly for 2 weeks; post within 10 days of filing",
+      "source_url": "https://sla.ny.gov/what-you-need-know-become-licensed-retailer"
+    },
+    {
+      "order": 9,
+      "title": "Answer SLA deficiency letters",
+      "agency": "NYS Liquor Authority (SLA)",
+      "form_name": "Response to deficiency letter (items like Certificate of Authority, Workers' Comp/Disability proof, assumed name receipt)",
+      "form_url": "",
+      "submit_to": "SLA examiner, per the letter",
+      "turnaround": "10 business days to respond to a deficiency letter",
+      "source_url": "https://sla.ny.gov/what-you-need-know-become-licensed-retailer"
+    },
+    {
+      "order": 10,
+      "title": "Get NYC Health Dept food service permit",
+      "agency": "NYC Department of Health and Mental Hygiene (via DCWP/NYC Business)",
+      "form_name": "Food Service Establishment Permit",
+      "form_url": "https://nyc-business.nyc.gov/nycbusiness/description/food-service-establishment-permit",
+      "submit_to": "Apply online through the NYC Health Department online permitting system ($280 fee)",
+      "turnaround": "You may open 22 days after submitting the application, even before the permit is issued",
+      "source_url": "https://nyc-business.nyc.gov/nycbusiness/description/food-service-establishment-permit"
+    },
+    {
+      "order": 11,
+      "title": "Serve alcohol only after license or permit is issued",
+      "agency": "NYS Liquor Authority (SLA)",
+      "form_name": "No form (license certificate or temporary permit)",
+      "form_url": "",
+      "submit_to": "Do not stock or serve alcohol (including BYOB) until licensed; a conditional approval is not enough",
+      "turnaround": "not stated",
+      "source_url": "https://sla.ny.gov/restaurant-license-quick-reference-0"
+    }
+  ],
+  "warnings": []
+}
