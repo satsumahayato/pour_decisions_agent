@@ -16,6 +16,7 @@ POST /chat
 
 from __future__ import annotations
 
+import asyncio
 import hashlib
 import json
 import sys
@@ -27,6 +28,7 @@ from anthropic import Anthropic
 from dotenv import find_dotenv, load_dotenv
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import StreamingResponse
 from pydantic import BaseModel, Field
 from tavily import TavilyClient
 
@@ -437,10 +439,32 @@ def monitor() -> dict:
         return {"type": "error", "message": str(exc)}
 
 
-@app.post("/chat")
-def chat(req: ChatRequest) -> dict:
+KEEPALIVE_SECONDS = 10
+
+
+def _chat_sync(req: ChatRequest) -> dict:
     try:
         return run_agent(req.intake, history=req.history, answers=req.answers, messages=req.messages)
     except Exception as exc:
         log(f"! /chat failed: {exc}")
         return {"type": "error", "message": str(exc)}
+
+
+@app.post("/chat")
+async def chat(req: ChatRequest) -> StreamingResponse:
+    """Run the agent, sending a space every few seconds until the JSON is ready.
+
+    Tunnels and proxies drop requests that stay silent too long (Cloudflare's
+    free tunnel at about 100 seconds), and a plan takes about 2 minutes.
+    Leading spaces are valid JSON whitespace, so the page's res.json() still works.
+    """
+    async def body():
+        task = asyncio.create_task(asyncio.to_thread(_chat_sync, req))
+        while True:
+            done, _ = await asyncio.wait({task}, timeout=KEEPALIVE_SECONDS)
+            if done:
+                break
+            yield " "
+        yield json.dumps(task.result())
+
+    return StreamingResponse(body(), media_type="application/json")

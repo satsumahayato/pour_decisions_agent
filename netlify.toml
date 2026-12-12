@@ -1,0 +1,4 @@
+# Netlify hosts only the intake page. The Python agent runs on Vercel.
+[build]
+  publish = "frontend"
+  command = ""
