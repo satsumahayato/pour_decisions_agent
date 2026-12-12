@@ -83,8 +83,7 @@ With the agent connected, the plan is researched live on official sites for the 
 
 Notes on the screenshots:
 
-- The "~22–26 weeks" estimate and the "~30 days" temporary permit card are defaults built into the page. They are shown when no step in the plan gives its own range in weeks. In this live run the agent found no official processing time (see "Your plan in brief"), so these figures were not researched for this address.
-- A contact email address in screenshot 10c is blurred.
+- The "~22–26 weeks" estimate and the "~30 days" temporary permit card are defaults built into the page, shown when no step in the plan gives its own range in weeks. In this run, the agent's summary ("Your plan in brief") gives the same figures and attributes them to the SLA. Check them with the SLA before relying on them.
 
 ## How it works
 
