@@ -1,4 +1,5 @@
-# Netlify hosts only the intake page. The Python agent runs on Vercel.
+# Netlify hosts only the web page in frontend/. The Python agent (agent/server.py)
+# runs separately; the page calls it at DEFAULT_AGENT_URL or ?agent=<url>.
 [build]
   publish = "frontend"
   command = ""
